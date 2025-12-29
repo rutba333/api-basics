@@ -20,15 +20,14 @@ def main():
    while True:
       user_input=input(
          "Press enter to get a new joke, or type 'q'/'exit' to quit:"
-      ).strip().lower
+      ).strip().lower()
+
+      
 
       if user_input in ("q","exit"):
          print("Goodbyee!")
          break 
       joke=get_random_joke()
-      
-
-   
       print(joke)
 if __name__=="__main__":
    main()
